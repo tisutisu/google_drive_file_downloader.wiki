@@ -18,10 +18,12 @@ To run the test suite named "test_file_downloads.py" inside "tests" directory:
 
 ### 2. Test scenarios that could not be automated in time:
 
-a. File download of size 1 GB
+a. File download of size more than 1 GB
 
 b. Internet connection lost during large size file download
 
 c. Running the script from linux client
+
+d. Trying to download using unauthorized users
    
 
