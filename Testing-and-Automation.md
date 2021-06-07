@@ -5,8 +5,8 @@
     b. configure the test cases with correct test data (file_id and file_name)
 
     c. For running the test cases present in "tests" directory :
- 
 python -m pytest tests/
+
 python -m pytest tests/test_file_downloads.py
 
 ### 2. Test scenarios that could not be automated in time:
