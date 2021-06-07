@@ -1,6 +1,6 @@
 ### 1. How to run the automated tests using "pytest"?
 
-    a. Install the "pytest" library using : <pip install pytest>
+    a. Install the "pytest" library using : pip install pytest
 
     b. configure the test cases with correct test data (file_id and file_name)
 
